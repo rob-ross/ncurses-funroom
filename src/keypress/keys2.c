@@ -14,6 +14,14 @@
 
 // modified from keys.c to read in wide chars so we can support unicode characters and meta sequences
 
+// to see the sequences used for key combinations on various terminals:
+// in the terminal type:
+//  od -An -tx1
+// then type the key combination you want to check, e.g., alt-F2.
+// press enter/return
+// The byte sequence is displayed.
+// ctrl-D, perhaps more than once,  to send EOF
+
 
 // defining a higher level semantic key that is a combination of keys (escape sequence)
 // makes it easier to work with that sequence.
