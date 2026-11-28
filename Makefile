@@ -14,6 +14,8 @@ all:
 	cd ${SRC_DIR}/menus       && $(MAKE)
 	cd ${SRC_DIR}/keypress    && $(MAKE)
 	cd ${SRC_DIR}/forms       && $(MAKE)
+	cd ${SRC_DIR}/mouse       && $(MAKE)
+
 
 
 	@echo
@@ -35,4 +37,5 @@ clean:
 	cd ${SRC_DIR}/menus       && $(MKE)	 clean
 	cd ${SRC_DIR}/keypress    && $(MAKE) clean
 	cd ${SRC_DIR}/forms       && $(MAKE) clean
+	cd ${SRC_DIR}/mouse       && $(MAKE) clean
 
